@@ -1,7 +1,39 @@
 ---Netflix Project---
 - CRA
 - Configured TailWind CSS
-
+- Header
+- Routing Of Body
+- Login In Form
+- Sign Up Form
+- Form Validation
+- useRef Hook
+- firebase setup
+- Deploying our app to production
+- create SignUp user Account
+- Implement Sign In user API
+- Created Redux Store with userSlice
+- Sign Up display Name and bug Fix
+- redirect to browse if signed in and redirect to login page if user not signed in
+- Registered TMDB API and create an app ANd get access Token(store it in constants/utils)
+- Get Data From TMDB now playing movies list API
+- fetch data from tmdb and update the store
+- custom hooks for now playing movies
+- create movieSlice
+- Update the store with movies Data
+- Planning for main container and secondary container
+- Fetch data for trailer Video
+- Update the store with Trailer Video Data
+- Embedded the youtube video and make it autoplay and mute
+- tailwind classes to make main container look 
+- Build Secondary Component
+- Build Movie List
+- Build Movie Card
+- TMDB Image CDN URL
+- Made the Browser page amazing with the Tailwind CSS
+- usePopularMovies Custom Hooks
+- GPT search page
+- GPT Search bar
+- Multi-Language Page(BONUS)
 
 
 -Description
